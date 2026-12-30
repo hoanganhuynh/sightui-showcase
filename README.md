@@ -1,8 +1,7 @@
 <p align="center">
-  <a href="https://sightui.dev"><img src="https://sightui.dev/sightui-iris.png" width="96" alt="SightUI"></a>
+  <a href="https://sightui.dev"><img src="https://sightui.dev/sightui-iris.png" width="100%" alt="SightUI"></a>
 </p>
 
-<h1 align="center">SightUI</h1>
 
 <p align="center"><strong>React components for apps that see.</strong><br>
 Turn camera feeds and model output into interactive overlays, alerts and 3D views.</p>
