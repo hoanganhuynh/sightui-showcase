@@ -3,8 +3,8 @@
 </p>
 
 
-<p align="center"><strong>React components for apps that see.</strong><br>
-Turn camera feeds and model output into interactive overlays, alerts and 3D views.</p>
+<p align="center"><strong>The UI SDK for AI cameras.</strong><br>
+Turn live detections into overlays, alerts and 3D views for web and mobile apps.</p>
 
 <p align="center">
   <a href="https://sightui.dev/use-cases"><strong>Explore 67 demos</strong></a> ·
@@ -26,15 +26,15 @@ Turn camera feeds and model output into interactive overlays, alerts and 3D view
 
 Bring your own video and detections. SightUI renders the interface from normalized coordinates and timestamps. The demos use sample data.
 
-## Install
+## Choose your package
 
-In a React 19 project, install the compiled SDK directly from SightUI.
+| Package | Install | Use it for |
+| --- | --- | --- |
+| [React](https://www.npmjs.com/package/@sightui.dev/react) | `npm install @sightui.dev/react` | React 19 components, overlays and 3D scenes. Includes the Core helpers and React icons. |
+| [Core](https://www.npmjs.com/package/@sightui.dev/core) | `npm install @sightui.dev/core` | Video coordinates, frame selection and YOLO adapters in plain JavaScript or TypeScript. |
+| [Icons](https://www.npmjs.com/package/@sightui.dev/icons) | `npm install @sightui.dev/icons` | 151 icons in three styles. Use standalone SVGs or React components. |
 
-```sh
-npm install https://sightui.dev/sdk/1.0.0.tgz
-```
-
-Import `@sightui/react/styles.css` once in your app entry. Components and TypeScript types are available from `@sightui/react`.
+For React, import `@sightui.dev/react/styles.css` once in your app entry. Mobile apps can embed the interface in a WebView. Go, Python and Rust backends can send detections as normalized JSON.
 
 [Connect your first camera](https://sightui.dev/docs/how-to-use) · [API reference](https://sightui.dev/docs) · [Guide for coding agents](https://sightui.dev/llms.txt)
 
